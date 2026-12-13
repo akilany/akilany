@@ -1,30 +1,45 @@
-<h1 align="center">Hi 👋, I'm Ammar Yasser</h1>
-<h3 align="center">A passionate software engineer</h3>
+# Ammar Yasser
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akilany&label=Profile%20views&color=0e75b6&style=flat" alt="akilany" /> </p>
+**Senior Software Engineer at [RocketDevs](https://rocketdevs.com)** · Cairo, Egypt
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akilany" alt="akilany" /></a> </p>
+I lead a team of 5 engineers at RocketDevs, and I led the build of [Hivemind](https://hivemind.hr), an AI applicant tracking system, from initial design to production. I work across the stack in TypeScript, React, Node.js, Go, PostgreSQL and AWS, with a focus on AI search, real-time systems and integrations.
 
-- 🔭 I’m currently working on [Hivemind](https://hivemind.hr)
+Most of my work lives in private company repositories, so the public repos here are mostly earlier projects.
 
-- 🌱 I’m currently learning **Product Management**
+## What I work on
 
-- 💬 Ask me about **React, Vue, Nodejs, and PostgreSQL**
+**[Hivemind](https://hivemind.hr)**: one workspace for hiring pipelines, assessments, AI interviews, sourcing and outreach. 41,000+ applications and 700+ hiring pipelines.
 
-- 📫 How to reach me **ammyass2@gmail.com**
+- Designed and built an AI search engine in Go, PostgreSQL and pgvector that searches 41,000+ past applications, ranks past applicants for a new job, and quotes resume evidence for each match.
+- Built an evaluation set of 443 interviewed candidates, so every ranking change is measured before it ships.
+- Built MCP tools and an OAuth 2.1 connector that let recruiters use Hivemind from Claude.
+- Built multi-channel outreach over email, SMS, LinkedIn and WhatsApp, with a unified inbox, and designed the layer that connects 14 providers.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ammaryasser-ay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ammaryasser-ay" height="30" width="40" /></a>
-<a href="https://fb.com/ammarkilany" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ammarkilany" height="30" width="40" /></a>
-<a href="https://www.behance.net/ammarkilany" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="ammarkilany" height="30" width="40" /></a>
-</p>
+**[RocketDevs Talent Marketplace](https://rocketdevs.com)**: where companies hire vetted engineers. 500+ clients.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+- Set up the Next.js frontend from scratch, and built interview scheduling, developer search and natural-language search with OpenAI.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akilany&show_icons=true&locale=en&layout=compact" alt="akilany" /></p>
+## Highlights
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akilany&show_icons=true&locale=en" alt="akilany" /></p>
+- Reviewed 1,400+ pull requests across three products.
+- Co-led a CI overhaul that cut end-to-end test runs from about 27 to 8.5 minutes.
+- Traced failing OpenAI and Google calls in production to a Node.js 22 bug and shipped the fix.
+- Rewrote PostgreSQL functions that scanned whole tables, cutting rows read from 11,880 to 60 on a 6,000-person dataset, with identical results.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akilany&" alt="akilany" /></p>
+## Tech
+
+- **Languages:** TypeScript, JavaScript, Go, Python, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Apollo Client
+- **Backend:** Node.js, Express, GraphQL (Hasura), REST APIs, WebSockets
+- **Data and AI:** PostgreSQL, pgvector, Redis, OpenAI, AI agents, MCP
+- **Cloud:** AWS (Lambda, SQS, S3, ECS, Elastic Beanstalk), Docker, GitHub Actions
+
+## Before RocketDevs
+
+- **Creatorfy (2022 to 2023):** full-stack engineer on a platform where creators earn from their fans. Built the fundraising product, live-stream events, booking and chat with Next.js, Python, Stripe and PubNub.
+- **Frontend and freelance work since 2020** in Vue.js, Nuxt.js and Node.js.
+- **B.Sc. in Computer Science**, October 6 University. Udacity nanodegrees in full-stack web development and React.
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/ammaryasser-ay) · [ammyass2@gmail.com](mailto:ammyass2@gmail.com)
