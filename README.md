@@ -61,11 +61,13 @@ xychart-beta
 
 ```mermaid
 timeline
-    2020 : Frontend work in Vue.js
-    2022 : CS degree : Freelance and RentUp : Joined Creatorfy
-    2023 : Joined RocketDevs : Built the marketplace frontend
-    2024 : Started Hivemind
-    2026 : AI search engine : MCP tools for Claude
+    2018 : Started a CS degree at October 6 University
+    2020 : First frontend job, building Vue.js apps
+    2022 : Finished a Udacity full-stack nanodegree : Freelance website for a Saudi client : Graduated : Joined Creatorfy
+    2023 : Shipped live-stream events and fundraising at Creatorfy : Joined RocketDevs : Built the marketplace frontend
+    2024 : Started building Hivemind : Natural-language developer search with OpenAI
+    2025 : AI-generated hiring pipelines : AI phone screening : Billing and credits on Stripe
+    2026 : Solved a production incident traced to Node.js 22 : Hivemind inside Claude through MCP : AI search over 41,000+ applications : CI runs cut from 27 to 8.5 minutes
 ```
 
 At Creatorfy I built fundraising, live-stream events, booking and chat for creators.
