@@ -1,4 +1,4 @@
-# Hey, I'm Ammar 👋
+# Hey, I'm Ammar
 
 I'm a software engineer in Cairo. These days I lead a small team of 5 at [RocketDevs](https://rocketdevs.com), where we're building [Hivemind](https://hivemind.hr), an AI-powered hiring platform. I've led it from the early designs all the way to production.
 
@@ -6,15 +6,15 @@ I work across the whole stack, and I usually end up deep in search, AI and getti
 
 Most of my work lives in private repos, so what you see here is mostly older stuff. The charts below come from those private repos.
 
-### 🛠️ What I've been building
+### What I've been building
 
-- 🔎 A search engine that digs through 41,000+ past applications and finds the people who fit a new job, with a quote from their resume to show why. Go, PostgreSQL and pgvector.
-- 📏 A test set of 443 interviewed candidates, so we know when search actually gets better instead of guessing.
-- 🤖 MCP tools and a one-click connector, so recruiters can use Hivemind straight from Claude.
-- 📬 Outreach over email, SMS, LinkedIn and WhatsApp, all landing in one inbox.
-- 🧑‍💻 The RocketDevs marketplace (500+ clients): I set up its frontend and built scheduling and search.
+- A search engine that digs through 41,000+ past applications and finds the people who fit a new job, with a quote from their resume to show why. Go, PostgreSQL and pgvector.
+- A test set of 443 interviewed candidates, so we know when search actually gets better instead of guessing.
+- MCP tools and a one-click connector, so recruiters can use Hivemind straight from Claude.
+- Outreach over email, SMS, LinkedIn and WhatsApp, all landing in one inbox.
+- The RocketDevs marketplace (500+ clients): I set up its frontend and built scheduling and search.
 
-### 📊 By the numbers
+### By the numbers
 
 591 pull requests shipped, and 1,400+ reviewed for teammates.
 
@@ -35,14 +35,14 @@ xychart-beta
     bar [61, 204, 116, 80, 130]
 ```
 
-### 🏆 A few things I'm proud of
+### A few things I'm proud of
 
 - Reviewed 1,400+ pull requests. Yes, really.
 - Helped cut our CI test runs from about 27 minutes to 8.5.
 - Hunted down a production bug where our OpenAI and Google calls kept failing. The culprit was Node.js 22.
 - Rewrote search functions that were scanning whole tables. In tests they went from reading 11,880 rows to 60.
 
-### 🧰 Stuff I use
+### Stuff I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
@@ -57,7 +57,7 @@ xychart-beta
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991)
 
-### 🕰️ How I got here
+### How I got here
 
 ```mermaid
 timeline
@@ -70,6 +70,6 @@ timeline
 
 At Creatorfy I built fundraising, live-stream events, booking and chat for creators.
 
-### 📫 Say hi
+### Say hi
 
 [LinkedIn](https://linkedin.com/in/ammaryasser-ay) · [ammyass2@gmail.com](mailto:ammyass2@gmail.com)
