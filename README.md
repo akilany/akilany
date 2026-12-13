@@ -1,45 +1,34 @@
-# Ammar Yasser
+# Hey, I'm Ammar 👋
 
-**Senior Software Engineer at [RocketDevs](https://rocketdevs.com)** · Cairo, Egypt
+I'm a software engineer in Cairo. These days I lead a small team of 5 at [RocketDevs](https://rocketdevs.com), where we're building [Hivemind](https://hivemind.hr), an AI-powered hiring platform. I've led it from the early designs all the way to production.
 
-I lead a team of 5 engineers at RocketDevs, and I led the build of [Hivemind](https://hivemind.hr), an AI applicant tracking system, from initial design to production. I work across the stack in TypeScript, React, Node.js, Go, PostgreSQL and AWS, with a focus on AI search, real-time systems and integrations.
+I work across the whole stack, and I usually end up deep in search, AI and getting systems to talk to each other.
 
-Most of my work lives in private company repositories, so the public repos here are mostly earlier projects.
+Most of my work lives in private repos, so what you see here is mostly older stuff.
 
-## What I work on
+### 🛠️ What I've been building
 
-**[Hivemind](https://hivemind.hr)**: one workspace for hiring pipelines, assessments, AI interviews, sourcing and outreach. 41,000+ applications and 700+ hiring pipelines.
+- 🔎 A search engine that digs through 41,000+ past applications and finds the people who fit a new job, with a quote from their resume to show why. Go, PostgreSQL and pgvector.
+- 📏 A test set of 443 interviewed candidates, so we know when search actually gets better instead of guessing.
+- 🤖 MCP tools and a one-click connector, so recruiters can use Hivemind straight from Claude.
+- 📬 Outreach over email, SMS, LinkedIn and WhatsApp, all landing in one inbox.
+- 🧑‍💻 The RocketDevs marketplace (500+ clients): I set up its frontend and built scheduling and search.
 
-- Designed and built an AI search engine in Go, PostgreSQL and pgvector that searches 41,000+ past applications, ranks past applicants for a new job, and quotes resume evidence for each match.
-- Built an evaluation set of 443 interviewed candidates, so every ranking change is measured before it ships.
-- Built MCP tools and an OAuth 2.1 connector that let recruiters use Hivemind from Claude.
-- Built multi-channel outreach over email, SMS, LinkedIn and WhatsApp, with a unified inbox, and designed the layer that connects 14 providers.
+### 🏆 A few things I'm proud of
 
-**[RocketDevs Talent Marketplace](https://rocketdevs.com)**: where companies hire vetted engineers. 500+ clients.
+- Reviewed 1,400+ pull requests. Yes, really.
+- Helped cut our CI test runs from about 27 minutes to 8.5.
+- Hunted down a production bug where our OpenAI and Google calls kept failing. The culprit was Node.js 22.
+- Rewrote search functions that were scanning whole tables. In tests they went from reading 11,880 rows to 60.
 
-- Set up the Next.js frontend from scratch, and built interview scheduling, developer search and natural-language search with OpenAI.
+### 🧰 Stuff I use
 
-## Highlights
+TypeScript · React · Next.js · Node.js · Go · Python · PostgreSQL · GraphQL · Redis · AWS · Docker
 
-- Reviewed 1,400+ pull requests across three products.
-- Co-led a CI overhaul that cut end-to-end test runs from about 27 to 8.5 minutes.
-- Traced failing OpenAI and Google calls in production to a Node.js 22 bug and shipped the fix.
-- Rewrote PostgreSQL functions that scanned whole tables, cutting rows read from 11,880 to 60 on a 6,000-person dataset, with identical results.
+### 🕰️ Before that
 
-## Tech
+Creatorfy (2022 to 2023), where I built fundraising, live-stream events, booking and chat for creators. Frontend and freelance work since 2020. CS degree from October 6 University.
 
-- **Languages:** TypeScript, JavaScript, Go, Python, SQL
-- **Frontend:** React, Next.js, Tailwind CSS, Apollo Client
-- **Backend:** Node.js, Express, GraphQL (Hasura), REST APIs, WebSockets
-- **Data and AI:** PostgreSQL, pgvector, Redis, OpenAI, AI agents, MCP
-- **Cloud:** AWS (Lambda, SQS, S3, ECS, Elastic Beanstalk), Docker, GitHub Actions
-
-## Before RocketDevs
-
-- **Creatorfy (2022 to 2023):** full-stack engineer on a platform where creators earn from their fans. Built the fundraising product, live-stream events, booking and chat with Next.js, Python, Stripe and PubNub.
-- **Frontend and freelance work since 2020** in Vue.js, Nuxt.js and Node.js.
-- **B.Sc. in Computer Science**, October 6 University. Udacity nanodegrees in full-stack web development and React.
-
-## Contact
+### 📫 Say hi
 
 [LinkedIn](https://linkedin.com/in/ammaryasser-ay) · [ammyass2@gmail.com](mailto:ammyass2@gmail.com)
