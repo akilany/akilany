@@ -4,7 +4,7 @@ I'm a software engineer in Cairo. These days I lead a small team of 5 at [Rocket
 
 I work across the whole stack, and I usually end up deep in search, AI and getting systems to talk to each other.
 
-Most of my work lives in private repos, so what you see here is mostly older stuff.
+Most of my work lives in private repos, so what you see here is mostly older stuff. The charts below come from those private repos.
 
 ### 🛠️ What I've been building
 
@@ -13,6 +13,27 @@ Most of my work lives in private repos, so what you see here is mostly older stu
 - 🤖 MCP tools and a one-click connector, so recruiters can use Hivemind straight from Claude.
 - 📬 Outreach over email, SMS, LinkedIn and WhatsApp, all landing in one inbox.
 - 🧑‍💻 The RocketDevs marketplace (500+ clients): I set up its frontend and built scheduling and search.
+
+### 📊 By the numbers
+
+591 pull requests shipped, and 1,400+ reviewed for teammates.
+
+```mermaid
+pie showData
+    title Pull requests I shipped, by product
+    "Hivemind" : 261
+    "Creatorfy" : 212
+    "RocketDevs marketplace" : 110
+    "Internal tools" : 8
+```
+
+```mermaid
+xychart-beta
+    title "Pull requests I shipped, per year"
+    x-axis [2022, 2023, 2024, 2025, 2026]
+    y-axis "Merged PRs" 0 --> 220
+    bar [61, 204, 116, 80, 130]
+```
 
 ### 🏆 A few things I'm proud of
 
@@ -23,11 +44,31 @@ Most of my work lives in private repos, so what you see here is mostly older stu
 
 ### 🧰 Stuff I use
 
-TypeScript · React · Next.js · Node.js · Go · Python · PostgreSQL · GraphQL · Redis · AWS · Docker
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991)
 
-### 🕰️ Before that
+### 🕰️ How I got here
 
-Creatorfy (2022 to 2023), where I built fundraising, live-stream events, booking and chat for creators. Frontend and freelance work since 2020. CS degree from October 6 University.
+```mermaid
+timeline
+    2020 : Frontend work in Vue.js
+    2022 : CS degree : Freelance and RentUp : Joined Creatorfy
+    2023 : Joined RocketDevs : Built the marketplace frontend
+    2024 : Started Hivemind
+    2026 : AI search engine : MCP tools for Claude
+```
+
+At Creatorfy I built fundraising, live-stream events, booking and chat for creators.
 
 ### 📫 Say hi
 
